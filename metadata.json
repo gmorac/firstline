@@ -1,0 +1,6 @@
+{
+  "name": "Firstline - Paso a Trazo",
+  "description": "Comunidad guiada de dibujo tradicional para aprender desde cero con lápiz, grafito y carboncillo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
